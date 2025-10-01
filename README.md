@@ -108,6 +108,7 @@ export default async function Page() {
 
 📜 Scripts
 
+```bash
 dev – Start dev server
 
 build – Build production app
@@ -117,6 +118,7 @@ start – Start production server
 lint – Run ESLint
 
 format – Run Prettier
+```
 
 🛣️ Roadmap
 
