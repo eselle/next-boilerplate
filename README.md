@@ -3,6 +3,7 @@
 A modern starter boilerplate that combines:
 
 - **[Next.js 14](https://nextjs.org/)** – App Router, Server Components, and optimized DX.
+- **[Tailwind CSS v4](https://tailwindcss.com/)** – Utility-first CSS framework with the new v4 features like CSS Cascade Layers, better performance, and zero-config setup.
 - **[Shadcn/ui](https://ui.shadcn.com/)** – Re-usable, accessible, and customizable UI components built with Radix UI and Tailwind CSS.
 - **[Supabase](https://supabase.com/)** – Database, authentication, and real-time backend-as-a-service.
 
@@ -63,6 +64,7 @@ yarn dev
 Your app should now be running at http://localhost:3000
 .
 
+```bash
 📂 Project Structure
 .
 ├── app/                # Next.js App Router
@@ -76,6 +78,7 @@ Your app should now be running at http://localhost:3000
 ├── packages/           
 │   └── ui/             # UI components with Shadcn 
 ├── ...
+```
 
 🧩 UI Components
 
